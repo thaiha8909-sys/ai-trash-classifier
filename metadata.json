@@ -1,0 +1,8 @@
+{
+  "name": "EcoScan AI: Waste Research",
+  "description": "An AI-powered tool for researchers to classify waste into Recyclable, Organic, and Hazardous categories using image analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
